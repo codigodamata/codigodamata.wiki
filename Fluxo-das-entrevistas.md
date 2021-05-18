@@ -1,1 +1,1 @@
-![](https://prnt.sc/132x714)
+![image](https://prnt.sc/132x714)
