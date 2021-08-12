@@ -1,3 +1,9 @@
+# 12/07/2021
+* 14 --> Roberto irá liberar para teste
+* 34 --> Lucas aprovou
+* 35 --> Lucas concluiu - Vinicius irá testar
+* 47 --> Lucas - ainda está em andamento
+
 # 05/07/2021
 
 Casos discutidos e responsabilidades
