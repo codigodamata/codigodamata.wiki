@@ -1,8 +1,14 @@
 # 19/07/2021
 * 9 --> Roberto terminado
 * 14 --> Roberto terminado
+* 19 --> Lucas colocou no branch do erro comum scripts. Terminado
+* 21 --> Deverá ser feito o merge antes da realização do caso devido a alterações nos campos.
+* 26 --> Lucas Máscara de CEP terminado
+* 28 --> Vinicius terminado máscara telefone
+* 31 --> Vinicius - rol de testemunas vazio - terminado
+* 32 --> Lucas removeu "Existing" ou "New" do requerido
 * 46 --> Roberto terminado
-
+* 47 --> Lucas terminou. Caso das listas
 
 
 # 12/07/2021
