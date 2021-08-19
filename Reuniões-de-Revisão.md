@@ -30,6 +30,7 @@
 * 46 --> Roberto irá liberar para teste
 * 47 --> Lucas - ainda está em andamento
 * 52 --> Lucas e Vinicius irão fazer em conjunto
+* 53 --> Lucas e Vinicius irão fazer em conjunto
 
 # 05/07/2021
 
