@@ -1,4 +1,4 @@
-# 19/07/2021
+# 19/08/2021
 * 9 --> Roberto terminado
 * 12 --> Lucas --> Irá fazer. Ver teste do Vinicius
 * 14 --> Roberto terminado
@@ -14,7 +14,8 @@
 * 45 --> Vinicius irá testar
 * 46 --> Roberto terminado
 * 47 --> Lucas terminou. Caso das listas. Resolvido também o 45.
-# 12/07/2021
+
+# 12/08/2021
 * 12 --> Vinicius testou e apontou dois locais para correção do Lucas
 * 14 --> Roberto irá liberar para teste
 * 19 --> Lucas irá procurar onde está o caso e colocar num branch Vinícius irá testar
@@ -32,7 +33,7 @@
 * 52 --> Lucas e Vinicius irão fazer em conjunto
 * 53 --> Lucas e Vinicius irão fazer em conjunto
 
-# 05/07/2021
+# 05/08/2021
 
 Casos discutidos e responsabilidades
 
