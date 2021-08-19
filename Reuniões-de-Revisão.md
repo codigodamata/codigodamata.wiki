@@ -5,8 +5,10 @@
 * 21 --> Deverá ser feito o merge antes da realização do caso devido a alterações nos campos.
 * 26 --> Lucas Máscara de CEP terminado
 * 28 --> Vinicius terminado máscara telefone
+* 30 --> Vinicius realizou pesquisa. Ver resposta do J Pyle. Roberto irá analisar.
 * 31 --> Vinicius - rol de testemunas vazio - terminado
 * 32 --> Lucas removeu "Existing" ou "New" do requerido
+* 35 --> Vinicius fez teste e colocará a data e horário do fato exata como obrigatórios
 * 46 --> Roberto terminado
 * 47 --> Lucas terminou. Caso das listas
 
