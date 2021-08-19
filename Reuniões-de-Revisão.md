@@ -1,17 +1,19 @@
 # 19/07/2021
 * 9 --> Roberto terminado
+* 12 --> Lucas --> Irá fazer. Ver teste do Vinicius
 * 14 --> Roberto terminado
 * 19 --> Lucas colocou no branch do erro comum scripts. Terminado
 * 21 --> Deverá ser feito o merge antes da realização do caso devido a alterações nos campos.
-* 26 --> Lucas Máscara de CEP terminado
-* 28 --> Vinicius terminado máscara telefone
+* 25 --> Vinicius irá testar
+* 26 --> Lucas Máscara de CEP terminado. Vinicius irá testar.
+* 28 --> Vinicius terminado máscara telefone. Lucas irá testar.
 * 30 --> Vinicius realizou pesquisa. Ver resposta do J Pyle. Roberto irá analisar.
 * 31 --> Vinicius - rol de testemunas vazio - terminado
-* 32 --> Lucas removeu "Existing" ou "New" do requerido
+* 32 --> Lucas removeu "Existing" ou "New" do requerido. Vinicius irá testar.
 * 35 --> Vinicius fez teste e colocará a data e horário do fato exata como obrigatórios
+* 45 --> Vinicius irá testar
 * 46 --> Roberto terminado
-* 47 --> Lucas terminou. Caso das listas
-
+* 47 --> Lucas terminou. Caso das listas. Resolvido também o 45.
 
 # 12/07/2021
 * 12 --> Vinicius testou e apontou dois locais para correção do Lucas
