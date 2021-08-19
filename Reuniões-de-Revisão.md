@@ -14,7 +14,6 @@
 * 45 --> Vinicius irá testar
 * 46 --> Roberto terminado
 * 47 --> Lucas terminou. Caso das listas. Resolvido também o 45.
-
 # 12/07/2021
 * 12 --> Vinicius testou e apontou dois locais para correção do Lucas
 * 14 --> Roberto irá liberar para teste
@@ -30,6 +29,7 @@
 * 35 --> Lucas concluiu - Vinicius irá testar
 * 46 --> Roberto irá liberar para teste
 * 47 --> Lucas - ainda está em andamento
+* 52 --> Lucas e Vinicius irão fazer em conjunto
 
 # 05/07/2021
 
