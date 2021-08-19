@@ -1,3 +1,10 @@
+# 19/07/2021
+* 9 --> Roberto terminado
+* 14 --> Roberto terminado
+* 46 --> Roberto terminado
+
+
+
 # 12/07/2021
 * 12 --> Vinicius testou e apontou dois locais para correção do Lucas
 * 14 --> Roberto irá liberar para teste
