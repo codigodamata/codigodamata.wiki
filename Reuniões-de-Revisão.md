@@ -1,3 +1,8 @@
+# 02/09/2021
+* 53 --> Roberto apresentou como solucionar o caso e fez implementação simples
+* Discutidos resumos da XXX semana de iniciação científica
+
+
 # 19/08/2021
 * 9 --> Roberto terminado
 * 12 --> Lucas --> Irá fazer. Ver teste do Vinicius
