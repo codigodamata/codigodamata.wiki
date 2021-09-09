@@ -3,6 +3,7 @@
 * Analisar erros de merge na próxima reunião
 * Discussão na próxima reunião de associação de requerido ao fato
 * 30 --> Roberto irá olhar
+* 44 --> Roberto irá atualizar -- Input not processed - Atualizar versão
 * 48 --> Lucas irá fazer (teste de vírgula)
 * 53 --> Lucas e Vinícius irão trabalhar no caso
 
