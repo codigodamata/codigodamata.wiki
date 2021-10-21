@@ -1,6 +1,10 @@
 # 20/10/2021
 * Relatórios das apresentações na XXX SIC
-* Apresentação no XVIII CIDH
+* Apresentação no XVIII CIDH - Gravação do vídeo na próxima semana - Agenda 2030 - Utilização da tecnologia para combate aos crimes ambientais. Abordar a formação de parcerias.
+* 30 --> Repriorizado - Baixa importância
+* 44 --> Roberto irá atualizar -- Input not processed - Atualizar versão
+* Analisar erros de merge na próxima reunião presencial
+
 
 # 09/09/2021
 * Feitas as inscrições para a XXX SIC
