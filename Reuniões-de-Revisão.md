@@ -1,3 +1,7 @@
+# 20/10/2021
+* Relatórios das apresentações na XXX SIC
+* Apresentação no XVII CIDH
+
 # 09/09/2021
 * Feitas as inscrições para a XXX SIC
 * Analisar erros de merge na próxima reunião
