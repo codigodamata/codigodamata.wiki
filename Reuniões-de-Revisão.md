@@ -1,6 +1,6 @@
 # 20/10/2021
 * Relatórios das apresentações na XXX SIC
-* Apresentação no XVII CIDH
+* Apresentação no XVIII CIDH
 
 # 09/09/2021
 * Feitas as inscrições para a XXX SIC
