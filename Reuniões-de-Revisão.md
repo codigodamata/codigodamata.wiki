@@ -4,6 +4,8 @@
 * 30 --> Repriorizado - Baixa importância
 * 44 --> Roberto irá atualizar -- Input not processed - Atualizar versão
 * Analisar erros de merge na próxima reunião presencial
+* 48 --> Terminado mas requer testes
+* 53 --> Falta corrigir o clear que é dado no caso de input errado
 
 
 # 09/09/2021
